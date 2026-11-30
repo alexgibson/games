@@ -1175,8 +1175,8 @@
     "developer": "Nintendo",
     "releaseDate": "Nov 05 2026",
     "medium": "Physical",
-    "status": "Backlog",
-    "score": null
+    "status": "Beat",
+    "score": 10
   },
   {
     "title": "Dragon's Dogma 2: Dark Arisen",
@@ -1211,8 +1211,8 @@
     "developer": "Capcom",
     "releaseDate": "Sept 25 2026",
     "medium": "Game Key Card",
-    "status": "Playing",
-    "score": null
+    "status": "Beat",
+    "score": 9
   },
   {
     "title": "Lies of P: Complete Edition",
@@ -1265,7 +1265,7 @@
     "developer": "Panic",
     "releaseDate": "Aug 04 2026",
     "medium": "Digital",
-    "status": "Wishlist",
+    "status": "Playing",
     "score": null
   },
   {
@@ -1320,6 +1320,15 @@
     "releaseDate": "Oct 16 2026",
     "medium": "Game Key Card",
     "status": "Wishlist",
+    "score": null
+  },
+  {
+    "title": "Stellar Blade Complete Edition",
+    "platform": "Nintendo Switch 2",
+    "developer": "Shift Up",
+    "releaseDate": "Nov 05 2026",
+    "medium": "Physical",
+    "status": "Playing",
     "score": null
   }
 ]
