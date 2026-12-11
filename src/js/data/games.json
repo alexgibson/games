@@ -874,11 +874,11 @@
   },
   {
     "title": "Metaphor: ReFantazio",
-    "platform": "Steam",
+    "platform": "Nintendo Switch 2",
     "developer": "Atlus",
-    "releaseDate": "October 11 2024",
-    "medium": "Digital",
-    "status": "Wishlist",
+    "releaseDate": "November 11 2026",
+    "medium": "Game Key Card",
+    "status": "Backlog",
     "score": null
   },
   {
@@ -948,8 +948,8 @@
     "title": "The Duskbloods",
     "platform": "Nintendo Switch 2",
     "developer": "FromSoftware",
-    "releaseDate": "December 31 2026",
-    "medium": "Physical",
+    "releaseDate": "March 18 2027",
+    "medium": "Game Key Card",
     "status": "Wishlist",
     "score": null
   },
@@ -1173,7 +1173,7 @@
     "title": "The Legend of Zelda: Ocarina of Time",
     "platform": "Nintendo Switch 2",
     "developer": "Nintendo",
-    "releaseDate": "Nov 05 2026",
+    "releaseDate": "November 05 2026",
     "medium": "Physical",
     "status": "Beat",
     "score": 10
@@ -1182,7 +1182,7 @@
     "title": "Dragon's Dogma 2: Dark Arisen",
     "platform": "Nintendo Switch 2",
     "developer": "Capcom",
-    "releaseDate": "Oct 09 2026",
+    "releaseDate": "October 09 2026",
     "medium": "Game Key Card",
     "status": "Backlog",
     "score": null
@@ -1191,7 +1191,7 @@
     "title": "Lords of the Fallen II",
     "platform": "Nintendo Switch 2",
     "developer": "CI Games",
-    "releaseDate": "Dec 25 2026",
+    "releaseDate": "April 29 2027",
     "medium": "Game Key Card",
     "status": "Wishlist",
     "score": null
@@ -1200,7 +1200,7 @@
     "title": "Final Fantasy Resonance",
     "platform": "Nintendo Switch 2",
     "developer": "Square Enix",
-    "releaseDate": "Oct 22 2026",
+    "releaseDate": "October 22 2026",
     "medium": "Game Key Card",
     "status": "Backlog",
     "score": null
@@ -1209,7 +1209,7 @@
     "title": "Onimusha: Way of the Sword",
     "platform": "Nintendo Switch 2",
     "developer": "Capcom",
-    "releaseDate": "Sept 25 2026",
+    "releaseDate": "September 25 2026",
     "medium": "Game Key Card",
     "status": "Beat",
     "score": 9
@@ -1218,7 +1218,7 @@
     "title": "Lies of P: Complete Edition",
     "platform": "Nintendo Switch 2",
     "developer": "Neowiz",
-    "releaseDate": "Aug 05 2026",
+    "releaseDate": "August 05 2026",
     "medium": "Game Key Card",
     "status": "Backlog",
     "score": null
@@ -1227,7 +1227,7 @@
     "title": "Kena: Bridge of Spirits",
     "platform": "Nintendo Switch 2",
     "developer": "Ember Lab",
-    "releaseDate": "Mar 26 2026",
+    "releaseDate": "March 26 2026",
     "medium": "Game Key Card",
     "status": "Wishlist",
     "score": null
@@ -1245,16 +1245,16 @@
     "title": "Final Fantasy VII Revalation",
     "platform": "Nintendo Switch 2",
     "developer": "Capcom",
-    "releaseDate": "Dec 25 2027",
+    "releaseDate": "December 25 2027",
     "medium": "Game Key Card",
-    "status": "Wishlist",
+    "status": "Backlog",
     "score": null
   },
   {
     "title": "Elden Ring: Tarnished Edition",
     "platform": "Nintendo Switch 2",
     "developer": "FromSoftware",
-    "releaseDate": "Aug 28 2026",
+    "releaseDate": "August 28 2026",
     "medium": "Game Key Card",
     "status": "Backlog",
     "score": null
@@ -1263,7 +1263,7 @@
     "title": "Big Walk",
     "platform": "Nintendo Switch 2",
     "developer": "Panic",
-    "releaseDate": "Aug 04 2026",
+    "releaseDate": "August 04 2026",
     "medium": "Digital",
     "status": "Playing",
     "score": null
@@ -1272,16 +1272,16 @@
     "title": "Monster Hunter Wilds",
     "platform": "Nintendo Switch 2",
     "developer": "Capcom",
-    "releaseDate": "Dec 04 2026",
+    "releaseDate": "December 04 2026",
     "medium": "Game Key Card",
-    "status": "Wishlist",
+    "status": "Backlog",
     "score": null
   },
   {
     "title": "Metroid Ravenous",
     "platform": "Nintendo Switch 2",
     "developer": "Nintendo / MercurySteam",
-    "releaseDate": "Jan 28 2027",
+    "releaseDate": "January 28 2027",
     "medium": "Physical",
     "status": "Backlog",
     "score": null
@@ -1290,8 +1290,8 @@
     "title": "Kirby and the World Beyond",
     "platform": "Nintendo Switch 2",
     "developer": "Nintendo",
-    "releaseDate": "Dec 31 2027",
-    "medium": "Physical",
+    "releaseDate": "March 04 2027",
+    "medium": "Game Key Card",
     "status": "Wishlist",
     "score": null
   },
@@ -1299,7 +1299,7 @@
     "title": "Resident Evil 2 Deluxe Edition",
     "platform": "Nintendo Switch 2",
     "developer": "Capcom",
-    "releaseDate": "Oct 16 2026",
+    "releaseDate": "October 16 2026",
     "medium": "Game Key Card",
     "status": "Wishlist",
     "score": null
@@ -1308,7 +1308,7 @@
     "title": "Resident Evil 3",
     "platform": "Nintendo Switch 2",
     "developer": "Capcom",
-    "releaseDate": "Oct 16 2026",
+    "releaseDate": "October 16 2026",
     "medium": "Game Key Card",
     "status": "Wishlist",
     "score": null
@@ -1317,7 +1317,7 @@
     "title": "Resident Evil 4 Gold Edition",
     "platform": "Nintendo Switch 2",
     "developer": "Capcom",
-    "releaseDate": "Oct 16 2026",
+    "releaseDate": "October 16 2026",
     "medium": "Game Key Card",
     "status": "Wishlist",
     "score": null
@@ -1326,7 +1326,7 @@
     "title": "Stellar Blade Complete Edition",
     "platform": "Nintendo Switch 2",
     "developer": "Shift Up",
-    "releaseDate": "Nov 05 2026",
+    "releaseDate": "November 05 2026",
     "medium": "Physical",
     "status": "Playing",
     "score": null
