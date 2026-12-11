@@ -6,15 +6,15 @@
   "private": true,
   "scripts": {
     "clean": "del dist/*",
-    "ts-check": "tsc --project tsconfig.json",
-    "lint": "prettier --check . && npm run oxlint && npm run ts-check",
+    "ts-check": "node node_modules/typescript7/bin/tsc --project tsconfig.json",
+    "lint": "prettier --check . && npm run eslint && npm run ts-check",
     "test": "npm run lint && jest",
     "format": "prettier --write .",
     "prestart": "npm run clean && npm run lint",
     "start": "parcel",
     "prebuild": "npm run clean && npm run lint",
     "build": "parcel build --no-cache --public-url /games/",
-    "oxlint": "oxlint --type-aware"
+    "eslint": "eslint --config eslint.config.mjs"
   },
   "author": "Alex Gibson",
   "repository": {
@@ -31,6 +31,8 @@
     "url": "https://github.com/alexgibson/games/issues/issues"
   },
   "devDependencies": {
+    "@eslint-react/eslint-plugin": "^5.30.8",
+    "@eslint/js": "^10.0.1",
     "@swc/core": "^1.16.22",
     "@swc/jest": "^0.2.39",
     "@testing-library/jest-dom": "^8.0.0",
@@ -40,13 +42,16 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "del-cli": "^8.0.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
-    "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2002",
     "parcel": "^2.16.4",
     "prettier": "^3.10.1",
-    "typescript": "^7.0.2"
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "typescript7": "npm:typescript@^7.0.2"
   },
   "dependencies": {
     "react": "^19.3.1",
